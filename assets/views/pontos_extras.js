@@ -1,6 +1,6 @@
 // Pontos Extras: lista, cadastro e detalhe da campanha.
-import { listar, criar, atualizar, excluir } from '../api.js?v=20261209a';
-import * as ui from '../ui.js?v=20261209a';
+import { listar, criar, atualizar, excluir } from '../api.js?v=20261220a';
+import * as ui from '../ui.js?v=20261220a';
 
 const hoje = () => new Date().toISOString().slice(0, 10);
 
