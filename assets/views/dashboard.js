@@ -1,7 +1,7 @@
 // Dashboard de pontos extras: resumo geral, por mês e por ponto extra.
-import { listar } from '../api.js?v=20261209a';
-import * as ui from '../ui.js?v=20261209a';
-import { statusDoPontoExtra } from './pontos_extras.js?v=20261209a';
+import { listar } from '../api.js?v=20261220a';
+import * as ui from '../ui.js?v=20261220a';
+import { statusDoPontoExtra } from './pontos_extras.js?v=20261220a';
 
 const mesDe = (data) => {
   if (!data) return 'Sem data';
