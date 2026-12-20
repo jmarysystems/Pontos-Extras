@@ -1,10 +1,10 @@
 // Shell: login, layout e rota única.
-import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261209a';
-import { SISTEMA } from './config.js?v=20261209a';
-import * as pontosExtras from './views/pontos_extras.js?v=20261209a';
-import * as pontoExtra from './views/ponto_extra.js?v=20261209a';
-import * as dashboard from './views/dashboard.js?v=20261209a';
-import * as ui from './ui.js?v=20261209a';
+import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261220a';
+import { SISTEMA } from './config.js?v=20261220a';
+import * as pontosExtras from './views/pontos_extras.js?v=20261220a';
+import * as pontoExtra from './views/ponto_extra.js?v=20261220a';
+import * as dashboard from './views/dashboard.js?v=20261220a';
+import * as ui from './ui.js?v=20261220a';
 const app = document.getElementById('app');
 let perfil = null;
 
