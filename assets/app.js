@@ -1,5 +1,5 @@
 // Shell: login, layout e rota única.
-import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261220a';
+import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261223j';
 import { SISTEMA } from './config.js?v=20261220a';
 import * as pontosExtras from './views/pontos_extras.js?v=20261220a';
 import * as pontoExtra from './views/ponto_extra.js?v=20261220a';
